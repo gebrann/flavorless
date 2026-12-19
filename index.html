@@ -1,0 +1,125 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<html>
+  <head>
+    <title>~*~ Gebe's 1997 Order Calc ~*~</title>
+  </head>
+  <body bgcolor="#008080" text="#000000" link="#0000ff" vlink="#800080">
+    <center>
+      <br />
+      <!-- Retro Title Banner -->
+      <table border="3" cellpadding="10" cellspacing="0" bgcolor="#c0c0c0" width="520">
+        <tr>
+          <td bgcolor="#000080">
+            <font face="Courier" color="#ffffff" size="3">
+              <b>[x] BobaCalc97.exe</b>
+            </font>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <center>
+              <marquee width="90%" behavior="alternate">
+                <font face="Courier" color="#800000" size="4">
+                  <b>*** WELCOME TO 1997 WEB 1.0 BOBA SPLITTER ***</b>
+                </font>
+              </marquee>
+              <p>
+                <tt>HTML 3.2 Final | Zero CSS | 100% Pure Tables &amp; JS</tt>
+              </p>
+            </center>
+          </td>
+        </tr>
+      </table>
+
+      <br />
+
+      <!-- Order Form Table -->
+      <table border="3" cellpadding="12" cellspacing="0" bgcolor="#c0c0c0" width="520">
+        <tr>
+          <td>
+            <form id="orderForm" onsubmit="addOrder(event)">
+              <font face="Arial" size="3"><b><u>Step 1: Add Member Drink Order</u></b></font>
+              <br /><br />
+              <table border="0" cellpadding="4">
+                <tr>
+                  <td><font face="Courier"><b>Member Name:</b></font></td>
+                  <td><input type="text" id="memberName" size="22" placeholder="e.g. Gebe" required /></td>
+                </tr>
+                <tr>
+                  <td><font face="Courier"><b>Boba Menu:</b></font></td>
+                  <td>
+                    <select id="drinkChoice">
+                      <option value="22000">Brown Sugar Boba (Rp 22.000)</option>
+                      <option value="18000">Taro Milk Tea (Rp 18.000)</option>
+                      <option value="25000">Matcha Cheese Foam (Rp 25.000)</option>
+                      <option value="15000">Classic Jasmine Tea (Rp 15.000)</option>
+                    </select>
+                  </td>
+                </tr>
+                <tr>
+                  <td><font face="Courier"><b>Quantity:</b></font></td>
+                  <td><input type="number" id="qty" value="1" min="1" max="10" size="5" required /></td>
+                </tr>
+              </table>
+              <br />
+              <center>
+                <input type="submit" value="[ + ADD ORDER ]" />
+                <input type="button" value="[ CLEAR ALL ]" onclick="resetOrders()" />
+              </center>
+            </form>
+          </td>
+        </tr>
+      </table>
+
+      <br />
+
+      <!-- 1997 ASCII Grant Meter -->
+      <table border="3" cellpadding="10" cellspacing="0" bgcolor="#ffffcc" width="520">
+        <tr>
+          <td>
+            <center>
+              <font face="Courier" size="3"><b>Club Boba Grant Tracker (Max: Rp 80.000)</b></font>
+              <br /><br />
+              <font face="Courier" size="4" color="#008000" id="asciiBar">
+                <b>[....................] 0%</b>
+              </font>
+              <br /><br />
+              <font face="Courier" size="3">
+                Total Bill: <b>Rp <span id="totalDisplay">0</span></b> |
+                Remaining Grant: <b>Rp <span id="remainDisplay">80.000</span></b>
+              </font>
+            </center>
+          </td>
+        </tr>
+      </table>
+
+      <br />
+
+      <!-- Live Order Ledger Table -->
+      <table border="2" cellpadding="8" cellspacing="0" bgcolor="#ffffff" width="520">
+        <tr bgcolor="#000080">
+          <th><font face="Courier" color="#ffffff">Member</font></th>
+          <th><font face="Courier" color="#ffffff">Drink</font></th>
+          <th><font face="Courier" color="#ffffff">Subtotal</font></th>
+          <th><font face="Courier" color="#ffffff">Del</font></th>
+        </tr>
+        <tbody id="orderTable">
+          <tr>
+            <td colspan="4" align="center">
+              <tt>No orders in ledger yet. Use the form above!</tt>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+      <br />
+      <hr width="520" />
+      <font face="Courier" color="#ffffff" size="2">
+        <tt>Best viewed in Netscape Navigator 4.0 at 800x600 | Visitor #000197</tt>
+      </font>
+      <br /><br />
+    </center>
+
+    <script src="script.js"></script>
+  </body>
+</html>
